@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Warung Kopi Pagi — Point and Click</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #1c130c; height: 100%; overflow: hidden; }
+  #stage { display: block; width: 100vw; height: 100vh; cursor: default; }
+  #hint {
+    position: fixed; left: 50%; bottom: 8px; transform: translateX(-50%);
+    color: #f5e6c8; font: 12px/1.4 system-ui, sans-serif; opacity: 0.75;
+    pointer-events: none; text-shadow: 0 1px 2px #000; white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="stage" width="1280" height="720"></canvas>
+<div id="hint">Klik hotspot atau Tab / Enter &middot; 1&ndash;5 pilih cepat &middot; Esc tutup dialog &middot; I tas</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
